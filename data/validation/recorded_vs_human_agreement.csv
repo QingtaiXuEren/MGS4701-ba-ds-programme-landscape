@@ -1,0 +1,9 @@
+﻿field,reference,nr_treatment,compared_n,matching_n,agreement_proportion,agreement_percent
+test_policy,primary_independent_coder,included,152,120,0.7894736842105263,78.94736842105263
+test_policy,primary_independent_coder,excluded,47,35,0.7446808510638298,74.46808510638297
+test_policy,resolved_gold_set,included,152,120,0.7894736842105263,78.94736842105263
+test_policy,resolved_gold_set,excluded,50,37,0.74,74.0
+prerequisite_status,primary_independent_coder,included,152,70,0.4605263157894737,46.05263157894737
+prerequisite_status,primary_independent_coder,excluded,69,53,0.7681159420289855,76.81159420289855
+prerequisite_status,resolved_gold_set,included,152,72,0.47368421052631576,47.368421052631575
+prerequisite_status,resolved_gold_set,excluded,73,55,0.7534246575342466,75.34246575342466

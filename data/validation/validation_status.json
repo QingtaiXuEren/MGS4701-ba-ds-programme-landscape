@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETED",
+  "analysis_records": 152,
+  "gold_set_items": 152,
+  "minimum_gold_items_met": true,
+  "unresolved_item_field_decisions": 0,
+  "overlap_disagreements": 35,
+  "within_coder_conflicts": 7,
+  "complete_overlap": true,
+  "all_coding_complete": true,
+  "master_source": "original_or_previously_activated_master",
+  "measured_agreement_results": true,
+  "automated_accuracy_claimed": false,
+  "validation_scope": [
+    "test_policy",
+    "prerequisite_status"
+  ]
+}

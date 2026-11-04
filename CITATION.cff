@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "BA/DS Master's Programme Landscape 2026"
+abstract: >-
+  A reproducible pilot dataset of 152 Business Analytics and Data Science master's programme
+  records across North America, Europe, Asia and Oceania, with two-field human validation,
+  Cohen's kappa reliability estimates, and an explicit fit model for shortlisting programmes.
+authors:
+  - name: "MGS4701 Group Project"
+version: "1.0.0"
+date-released: "2026-11-04"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - business analytics
+  - data science
+  - master's programmes
+  - higher education
+  - reproducibility
+  - inter-coder agreement

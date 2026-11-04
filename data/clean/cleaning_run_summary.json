@@ -1,0 +1,29 @@
+{
+  "raw_records": 155,
+  "analysis_records": 152,
+  "distinct_programme_ids": 148,
+  "removed_records": 3,
+  "region_corrections": 1,
+  "raw_source": "data\\raw\\pilot_data_raw.csv",
+  "reference_checks": [
+    {
+      "reference": "pilot_data_clean.csv",
+      "status": "all_rows_and_fields_match",
+      "rows": 152,
+      "columns": 40
+    },
+    {
+      "reference": "pilot_data_clean_all155.csv",
+      "status": "all_rows_and_fields_match",
+      "rows": 155,
+      "columns": 40
+    },
+    {
+      "reference": "dedup_log.csv",
+      "status": "all_rows_and_fields_match",
+      "rows": 3,
+      "columns": 40
+    }
+  ],
+  "raw_sha256": "8d39071b28560ee0bf57c59d35f0fd2bc8b5bd5a2dc7283607c774b9fd3a89bf"
+}

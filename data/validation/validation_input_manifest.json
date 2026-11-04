@@ -1,0 +1,9 @@
+{
+  "data\\clean\\pilot_data_clean.csv": "e19018fb6a06f2c1c1a2e4bcfcecefb4af8becaa4d481cd5d7e7ca32e9d0b266",
+  "data\\validation\\item_master.csv": "100c8af1d469cb4e599b1c8952e80e846d8801df1f3ac1dcd77df356c175d76a",
+  "data\\validation\\gold_set_codebook.csv": "a6c3eba56c94bef5546c47a43f9d10a4957456da95386fa1b553ad679c38bea1",
+  "data\\validation\\coder_A_152_completed.csv": "fc763962cb35c70d47be8bdafda663766c333f99213f38ee1968d4d6e4f69a4c",
+  "data\\validation\\coder_B_152_completed.csv": "865a7c8edd296f5ee51a7a7af43b7e2e571343ad1fc6c544661e11fd0f54c34c",
+  "data\\validation\\overlap_A_completed.csv": "2c1257078c4daf01ca1fa2bfcdca87c48f7fd2ba3b8f1a778be25093f1459dd1",
+  "data\\validation\\overlap_B_completed.csv": "02da600ccb7d84eb6d9eb7b553c993bbcb5be0184d97427c8c265b9cd93d5fe7"
+}

@@ -1,0 +1,7 @@
+﻿file,coder_id,field,expected_n,reviewed_n,unfinished_n,not_reported_n,substantive_n
+coder_A_152_completed.csv,A,test_policy,152,152,0,100,52
+coder_B_152_completed.csv,B,prerequisite_status,152,152,0,54,98
+overlap_A_completed.csv,A,test_policy,40,40,0,17,23
+overlap_A_completed.csv,A,prerequisite_status,40,40,0,4,36
+overlap_B_completed.csv,B,test_policy,40,40,0,28,12
+overlap_B_completed.csv,B,prerequisite_status,40,40,0,9,31

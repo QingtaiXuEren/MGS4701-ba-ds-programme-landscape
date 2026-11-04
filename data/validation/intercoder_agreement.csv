@@ -1,0 +1,5 @@
+﻿field,nr_treatment,paired_n,matching_n,agreement_proportion,agreement_percent,cohen_kappa_unweighted,kappa_status
+test_policy,included,40,21,0.525,52.5,0.30147058823529416,defined
+test_policy,excluded,12,4,0.3333333333333333,33.33333333333333,0.13513513513513511,defined
+prerequisite_status,included,40,24,0.6,60.0,0.2990142387732749,defined
+prerequisite_status,excluded,28,23,0.8214285714285714,82.14285714285714,0.48339483394833943,defined

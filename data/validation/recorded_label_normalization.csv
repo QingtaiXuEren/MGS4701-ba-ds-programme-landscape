@@ -1,0 +1,305 @@
+﻿item_token,field,source_column,recorded_text,normalized_label,normalization_status
+T5c178e332,test_policy,GRE_GMAT_policy,Not required,Not required,mapped
+T5c178e332,prerequisite_status,prerequisites,,Not reported,mapped
+Ta989e146d,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Ta989e146d,prerequisite_status,prerequisites,Required,Required,mapped
+T202d66728,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T202d66728,prerequisite_status,prerequisites,Required,Required,mapped
+T935739d3c,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T935739d3c,prerequisite_status,prerequisites,Required,Required,mapped
+Ta8fc86999,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Ta8fc86999,prerequisite_status,prerequisites,Required,Required,mapped
+T38ce66d45,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T38ce66d45,prerequisite_status,prerequisites,Required,Required,mapped
+T7ee6fb44b,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T7ee6fb44b,prerequisite_status,prerequisites,Required,Required,mapped
+Tfbc547656,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tfbc547656,prerequisite_status,prerequisites,,Not reported,mapped
+Tb8dc889d6,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tb8dc889d6,prerequisite_status,prerequisites,,Not reported,mapped
+T924286211,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T924286211,prerequisite_status,prerequisites,Required,Required,mapped
+T9f6ba3a9f,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T9f6ba3a9f,prerequisite_status,prerequisites,,Not reported,mapped
+T97ac2e8a1,test_policy,GRE_GMAT_policy,Not required,Not required,mapped
+T97ac2e8a1,prerequisite_status,prerequisites,Required,Required,mapped
+T804f76559,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T804f76559,prerequisite_status,prerequisites,Required (bachelor degree or equivalent),Required,mapped
+T49198c263,test_policy,GRE_GMAT_policy,Required,Required,mapped
+T49198c263,prerequisite_status,prerequisites,Recommended,Recommended,mapped
+Te96ef4b51,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Te96ef4b51,prerequisite_status,prerequisites,Recommended,Recommended,mapped
+Tfca408007,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tfca408007,prerequisite_status,prerequisites,,Not reported,mapped
+Te2c25e39b,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Te2c25e39b,prerequisite_status,prerequisites,Required,Required,mapped
+Tf028ec774,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tf028ec774,prerequisite_status,prerequisites,,Not reported,mapped
+Taa0bfa891,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Taa0bfa891,prerequisite_status,prerequisites,Required,Required,mapped
+T1bb1cb611,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T1bb1cb611,prerequisite_status,prerequisites,Required,Required,mapped
+Tc87aff980,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tc87aff980,prerequisite_status,prerequisites,Recommended,Recommended,mapped
+T28714bce6,test_policy,GRE_GMAT_policy,Required,Required,mapped
+T28714bce6,prerequisite_status,prerequisites,,Not reported,mapped
+Ta80c6ae8f,test_policy,GRE_GMAT_policy,Waived-Conditional,Waived-Conditional,mapped
+Ta80c6ae8f,prerequisite_status,prerequisites,Recommended,Recommended,mapped
+Tf58a8902f,test_policy,GRE_GMAT_policy,Recommended,Recommended,mapped
+Tf58a8902f,prerequisite_status,prerequisites,Not required,Not required,mapped
+T7c6928b52,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T7c6928b52,prerequisite_status,prerequisites,Required,Required,mapped
+Ta9ff7b57b,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Ta9ff7b57b,prerequisite_status,prerequisites,Required (bachelor degree or equivalent),Required,mapped
+T87ff047cb,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T87ff047cb,prerequisite_status,prerequisites,Not required,Not required,mapped
+T4c9d888cd,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T4c9d888cd,prerequisite_status,prerequisites,Recommended,Recommended,mapped
+T8eece5020,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T8eece5020,prerequisite_status,prerequisites,"Required (strong mathematics, probability, statistics and programming background)",Required,mapped
+Tb55bb6c89,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tb55bb6c89,prerequisite_status,prerequisites,Required,Required,mapped
+Taeebcf084,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Taeebcf084,prerequisite_status,prerequisites,"Required (engineering/technical, mathematics and computing skills)",Required,mapped
+T9a45f9870,test_policy,GRE_GMAT_policy,Required,Required,mapped
+T9a45f9870,prerequisite_status,prerequisites,Recommended,Recommended,mapped
+Tb1dd8206f,test_policy,GRE_GMAT_policy,Required,Required,mapped
+Tb1dd8206f,prerequisite_status,prerequisites,Required,Required,mapped
+Ta389e724b,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Ta389e724b,prerequisite_status,prerequisites,Required,Required,mapped
+T6ac5a670d,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T6ac5a670d,prerequisite_status,prerequisites,Required,Required,mapped
+T83da882bf,test_policy,GRE_GMAT_policy,Waived-Conditional,Waived-Conditional,mapped
+T83da882bf,prerequisite_status,prerequisites,Required,Required,mapped
+Tea3eed1c6,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tea3eed1c6,prerequisite_status,prerequisites,Required (AQF level 8 equivalent in a quantitative discipline),Required,mapped
+T9aeff0725,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T9aeff0725,prerequisite_status,prerequisites,"Required (degree with at least 60 ECTS in mathematics, statistics and programming)",Required,mapped
+T9e1cb00bb,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T9e1cb00bb,prerequisite_status,prerequisites,Required,Required,mapped
+Tae3da1eea,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Tae3da1eea,prerequisite_status,prerequisites,Not required,Not required,mapped
+T325adf7b3,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T325adf7b3,prerequisite_status,prerequisites,Required,Required,mapped
+T04dcfee4f,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T04dcfee4f,prerequisite_status,prerequisites,Required,Required,mapped
+T73c02c253,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T73c02c253,prerequisite_status,prerequisites,Required,Required,mapped
+T24d289279,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T24d289279,prerequisite_status,prerequisites,,Not reported,mapped
+T2042ac4ec,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T2042ac4ec,prerequisite_status,prerequisites,Required,Required,mapped
+Tcf9edcfeb,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tcf9edcfeb,prerequisite_status,prerequisites,,Not reported,mapped
+T69c55c8c1,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T69c55c8c1,prerequisite_status,prerequisites,Required,Required,mapped
+T84dc3e805,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T84dc3e805,prerequisite_status,prerequisites,Required,Required,mapped
+Tdf88252e3,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Tdf88252e3,prerequisite_status,prerequisites,Required,Required,mapped
+Td523f50b2,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Td523f50b2,prerequisite_status,prerequisites,Required,Required,mapped
+T0b17b4f3f,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T0b17b4f3f,prerequisite_status,prerequisites,,Not reported,mapped
+T649fb695f,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T649fb695f,prerequisite_status,prerequisites,,Not reported,mapped
+T44fe1ccd3,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T44fe1ccd3,prerequisite_status,prerequisites,,Not reported,mapped
+Tfb75720bc,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tfb75720bc,prerequisite_status,prerequisites,,Not reported,mapped
+Td4608fe7b,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Td4608fe7b,prerequisite_status,prerequisites,Required,Required,mapped
+Tf815b0baf,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Tf815b0baf,prerequisite_status,prerequisites,,Not reported,mapped
+T46d6a3c04,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T46d6a3c04,prerequisite_status,prerequisites,"Required (programming, calculus and linear algebra prerequisites)",Required,mapped
+T932493226,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T932493226,prerequisite_status,prerequisites,,Not reported,mapped
+T3bcb9c889,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T3bcb9c889,prerequisite_status,prerequisites,,Not reported,mapped
+T46182456b,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T46182456b,prerequisite_status,prerequisites,Required,Required,mapped
+T41b0280ef,test_policy,GRE_GMAT_policy,Not required,Not required,mapped
+T41b0280ef,prerequisite_status,prerequisites,Required,Required,mapped
+Tb1383da1f,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tb1383da1f,prerequisite_status,prerequisites,,Not reported,mapped
+T27175fe23,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T27175fe23,prerequisite_status,prerequisites,,Not reported,mapped
+T835ea9627,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T835ea9627,prerequisite_status,prerequisites,,Not reported,mapped
+T02e0e2b15,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T02e0e2b15,prerequisite_status,prerequisites,,Not reported,mapped
+Te09e44d9c,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Te09e44d9c,prerequisite_status,prerequisites,Required,Required,mapped
+Tefffafdc2,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tefffafdc2,prerequisite_status,prerequisites,Required,Required,mapped
+Te989bae5a,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Te989bae5a,prerequisite_status,prerequisites,Required,Required,mapped
+T294a1d1e5,test_policy,GRE_GMAT_policy,Not required,Not required,mapped
+T294a1d1e5,prerequisite_status,prerequisites,Required,Required,mapped
+Td02adaa02,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Td02adaa02,prerequisite_status,prerequisites,,Not reported,mapped
+T974e273c7,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T974e273c7,prerequisite_status,prerequisites,Required,Required,mapped
+Tdb509879d,test_policy,GRE_GMAT_policy,Not required,Not required,mapped
+Tdb509879d,prerequisite_status,prerequisites,Required (math and computer science prerequisites),Required,mapped
+T6bcfd24e6,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T6bcfd24e6,prerequisite_status,prerequisites,Recommended,Recommended,mapped
+Tf7fca4ada,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tf7fca4ada,prerequisite_status,prerequisites,Required,Required,mapped
+T8ee108013,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T8ee108013,prerequisite_status,prerequisites,,Not reported,mapped
+Tec49ac904,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tec49ac904,prerequisite_status,prerequisites,"Required (foundational math, statistics and programming skills)",Required,mapped
+T2dac51ac9,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T2dac51ac9,prerequisite_status,prerequisites,Not required,Not required,mapped
+T957d71ba8,test_policy,GRE_GMAT_policy,Waived-Conditional,Waived-Conditional,mapped
+T957d71ba8,prerequisite_status,prerequisites,Not required,Not required,mapped
+T3fffe9936,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T3fffe9936,prerequisite_status,prerequisites,Required,Required,mapped
+T2bda90c64,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T2bda90c64,prerequisite_status,prerequisites,Required,Required,mapped
+T71f34a4f4,test_policy,GRE_GMAT_policy,Waived/Conditional,Waived-Conditional,mapped
+T71f34a4f4,prerequisite_status,prerequisites,,Not reported,mapped
+Td84528058,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Td84528058,prerequisite_status,prerequisites,Required,Required,mapped
+T3d31cb06d,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T3d31cb06d,prerequisite_status,prerequisites,Required,Required,mapped
+T2288a28c1,test_policy,GRE_GMAT_policy,Recommended,Recommended,mapped
+T2288a28c1,prerequisite_status,prerequisites,Required,Required,mapped
+Tecc74d998,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tecc74d998,prerequisite_status,prerequisites,,Not reported,mapped
+T9f0e56850,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T9f0e56850,prerequisite_status,prerequisites,Required,Required,mapped
+T0b77a4020,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T0b77a4020,prerequisite_status,prerequisites,,Not reported,mapped
+T06d64b8d0,test_policy,GRE_GMAT_policy,Waived/Conditional,Waived-Conditional,mapped
+T06d64b8d0,prerequisite_status,prerequisites,,Not reported,mapped
+Tc336e622f,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Tc336e622f,prerequisite_status,prerequisites,Required,Required,mapped
+T4f2d51f63,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T4f2d51f63,prerequisite_status,prerequisites,Required,Required,mapped
+Td74b00aa3,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Td74b00aa3,prerequisite_status,prerequisites,Required,Required,mapped
+T2e053d6b5,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T2e053d6b5,prerequisite_status,prerequisites,,Not reported,mapped
+T3ea759c5d,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T3ea759c5d,prerequisite_status,prerequisites,Required,Required,mapped
+T342fc4233,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T342fc4233,prerequisite_status,prerequisites,,Not reported,mapped
+Te5e025916,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Te5e025916,prerequisite_status,prerequisites,Required,Required,mapped
+T037445328,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T037445328,prerequisite_status,prerequisites,,Not reported,mapped
+Tdf1859050,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Tdf1859050,prerequisite_status,prerequisites,Required,Required,mapped
+Tf48973aec,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tf48973aec,prerequisite_status,prerequisites,,Not reported,mapped
+T6e8cbbcef,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T6e8cbbcef,prerequisite_status,prerequisites,Required,Required,mapped
+T5ba328d81,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T5ba328d81,prerequisite_status,prerequisites,Required,Required,mapped
+T6f78f0d19,test_policy,GRE_GMAT_policy,Not required,Not required,mapped
+T6f78f0d19,prerequisite_status,prerequisites,Required,Required,mapped
+T3c0d977a4,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T3c0d977a4,prerequisite_status,prerequisites,Not required,Not required,mapped
+T9b0e7b607,test_policy,GRE_GMAT_policy,Waived-Conditional,Waived-Conditional,mapped
+T9b0e7b607,prerequisite_status,prerequisites,Required,Required,mapped
+Tf54b08a67,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Tf54b08a67,prerequisite_status,prerequisites,Required,Required,mapped
+Tfd76b6468,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tfd76b6468,prerequisite_status,prerequisites,Required,Required,mapped
+T60067da04,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T60067da04,prerequisite_status,prerequisites,,Not reported,mapped
+Tf158c4a40,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tf158c4a40,prerequisite_status,prerequisites,,Not reported,mapped
+T6a4b2c99f,test_policy,GRE_GMAT_policy,Waived-Conditional,Waived-Conditional,mapped
+T6a4b2c99f,prerequisite_status,prerequisites,Recommended,Recommended,mapped
+T31f40722f,test_policy,GRE_GMAT_policy,Required,Required,mapped
+T31f40722f,prerequisite_status,prerequisites,Required,Required,mapped
+T414795bbf,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T414795bbf,prerequisite_status,prerequisites,,Not reported,mapped
+T62fee82bc,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T62fee82bc,prerequisite_status,prerequisites,,Not reported,mapped
+T7796ae1ac,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T7796ae1ac,prerequisite_status,prerequisites,,Not reported,mapped
+T6c6e5ff64,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T6c6e5ff64,prerequisite_status,prerequisites,Required,Required,mapped
+T1613c21c4,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T1613c21c4,prerequisite_status,prerequisites,,Not reported,mapped
+T3968a481f,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T3968a481f,prerequisite_status,prerequisites,Required,Required,mapped
+T829e27b94,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T829e27b94,prerequisite_status,prerequisites,Required,Required,mapped
+T287df3576,test_policy,GRE_GMAT_policy,Not required,Not required,mapped
+T287df3576,prerequisite_status,prerequisites,,Not reported,mapped
+T86625648e,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T86625648e,prerequisite_status,prerequisites,Required,Required,mapped
+Taf1d05238,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Taf1d05238,prerequisite_status,prerequisites,Recommended,Recommended,mapped
+Tfbc2009d8,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Tfbc2009d8,prerequisite_status,prerequisites,Required,Required,mapped
+Td27583305,test_policy,GRE_GMAT_policy,Required,Required,mapped
+Td27583305,prerequisite_status,prerequisites,Required,Required,mapped
+T63dba3e32,test_policy,GRE_GMAT_policy,Waived-Conditional,Waived-Conditional,mapped
+T63dba3e32,prerequisite_status,prerequisites,Required,Required,mapped
+T56c2f7aa8,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T56c2f7aa8,prerequisite_status,prerequisites,Recommended,Recommended,mapped
+Tf0b79467c,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+Tf0b79467c,prerequisite_status,prerequisites,,Not reported,mapped
+Ted038dbf4,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Ted038dbf4,prerequisite_status,prerequisites,Recommended (undergraduate business statistics),Recommended,mapped
+Teb9ef49ab,test_policy,GRE_GMAT_policy,Waived-Conditional,Waived-Conditional,mapped
+Teb9ef49ab,prerequisite_status,prerequisites,Recommended,Recommended,mapped
+T89ef8d629,test_policy,GRE_GMAT_policy,Not required,Not required,mapped
+T89ef8d629,prerequisite_status,prerequisites,"Required (calculus, linear algebra, probability/statistics, programming)",Required,mapped
+Tef731c7ce,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tef731c7ce,prerequisite_status,prerequisites,,Not reported,mapped
+T43c936d61,test_policy,GRE_GMAT_policy,Not required,Not required,mapped
+T43c936d61,prerequisite_status,prerequisites,Not required,Not required,mapped
+T5870a519f,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T5870a519f,prerequisite_status,prerequisites,,Not reported,mapped
+Ta3c95a417,test_policy,GRE_GMAT_policy,Required,Required,mapped
+Ta3c95a417,prerequisite_status,prerequisites,Required,Required,mapped
+T338ed4ba6,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T338ed4ba6,prerequisite_status,prerequisites,Required,Required,mapped
+Tb99b127fa,test_policy,GRE_GMAT_policy,Not required,Not required,mapped
+Tb99b127fa,prerequisite_status,prerequisites,Required,Required,mapped
+Td56e55efb,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Td56e55efb,prerequisite_status,prerequisites,,Not reported,mapped
+T01596ea00,test_policy,GRE_GMAT_policy,Waived-Conditional,Waived-Conditional,mapped
+T01596ea00,prerequisite_status,prerequisites,Required,Required,mapped
+T94a1f4ae4,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T94a1f4ae4,prerequisite_status,prerequisites,Required (strong technical/CS background),Required,mapped
+T9a7c41602,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T9a7c41602,prerequisite_status,prerequisites,Required,Required,mapped
+Tfc207cc1e,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tfc207cc1e,prerequisite_status,prerequisites,Required,Required,mapped
+Tdf960daf7,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tdf960daf7,prerequisite_status,prerequisites,Required,Required,mapped
+Ta3ac4a9de,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Ta3ac4a9de,prerequisite_status,prerequisites,Required (bachelor degree or equivalent),Required,mapped
+T189efcd58,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T189efcd58,prerequisite_status,prerequisites,Not required,Not required,mapped
+T31a1d6ddc,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T31a1d6ddc,prerequisite_status,prerequisites,,Not reported,mapped
+T2233f169b,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T2233f169b,prerequisite_status,prerequisites,Required (related quantitative preparation),Required,mapped
+T7fae9085b,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T7fae9085b,prerequisite_status,prerequisites,,Not reported,mapped
+T66cbb5ddb,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T66cbb5ddb,prerequisite_status,prerequisites,Recommended,Recommended,mapped
+T955ecb972,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T955ecb972,prerequisite_status,prerequisites,,Not reported,mapped
+T8c649324f,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T8c649324f,prerequisite_status,prerequisites,Required,Required,mapped
+T46ee761e7,test_policy,GRE_GMAT_policy,,Not reported,mapped
+T46ee761e7,prerequisite_status,prerequisites,Required,Required,mapped
+Te5dbaab49,test_policy,GRE_GMAT_policy,Not required,Not required,mapped
+Te5dbaab49,prerequisite_status,prerequisites,Required,Required,mapped
+T7b051731b,test_policy,GRE_GMAT_policy,Optional,Optional,mapped
+T7b051731b,prerequisite_status,prerequisites,,Not reported,mapped
+Tdd336acd8,test_policy,GRE_GMAT_policy,,Not reported,mapped
+Tdd336acd8,prerequisite_status,prerequisites,,Not reported,mapped
+T9d7a86912,test_policy,GRE_GMAT_policy,Not required,Not required,mapped
+T9d7a86912,prerequisite_status,prerequisites,Required,Required,mapped

@@ -1,0 +1,17 @@
+# Preserve byte-level content for data and artefact files so that
+# row-by-row equality checks in the notebooks are reproducible after clone.
+*.csv -text
+*.json -text
+*.ipynb -text
+
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+
+# Normalise line endings for source files only.
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.cff text eol=lf

@@ -1,0 +1,27 @@
+# Data licence — CC BY 4.0
+
+The datasets in `data/` and the documentation in `docs/` are licensed under the
+**Creative Commons Attribution 4.0 International (CC BY 4.0)** licence.
+
+You are free to share and adapt the material for any purpose, including
+commercially, provided you give appropriate credit, link to the licence, and
+indicate whether changes were made.
+
+Full licence text: <https://creativecommons.org/licenses/by/4.0/legalcode>
+
+## Attribution
+
+> MGS4701 Group Project (2026). *BA/DS Master's Programme Landscape 2026: pilot
+> dataset of 152 programme records across North America, Europe, Asia and
+> Oceania.* Licensed CC BY 4.0.
+
+## Scope and third-party rights
+
+- The dataset records facts and short quotations drawn from university
+  admissions and programme pages. The underlying pages remain the property of
+  their institutions; `source_url` is preserved on every row so claims can be
+  traced back to the original source.
+- Brand and programme names are used descriptively and remain trademarks of
+  their owners.
+- This licence does not grant rights to any third-party page content beyond
+  what applicable law allows.
