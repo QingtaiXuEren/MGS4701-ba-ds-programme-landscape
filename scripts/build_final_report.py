@@ -276,58 +276,45 @@ PAGEBREAK()
 # ----------------------------------------------------------- exec summary
 H1("Executive summary")
 P(
-    "A student finishing a business analytics degree has to decide, in a few weeks, which master's "
-    "programmes to spend money and effort applying to. Rankings do not answer that question, and "
-    "university marketing pages are written to attract applications. This project replaces both with a "
-    "small, checkable dataset: 152 master's programmes in Business Analytics and Data Science across "
-    "North America, Europe, Asia and Oceania, each row read from the university's own website between "
-    "26 September and 31 October 2026."
+    "A student finishing a business analytics degree must decide, in a few weeks, which master's "
+    "programmes are worth applying to. Rankings do not answer that question, and marketing pages are "
+    "written to attract applications. We built a checkable alternative: 152 programmes across North "
+    "America, Europe, Asia and Oceania, each read from the university's own pages between 26 September "
+    "and 31 October 2026."
 )
 P(
-    "Four things stand out. First, the quantitative core is almost universal: statistics is a required "
-    f"course in {core_overall['statistics']:.0%} of the programmes we could code, programming in "
-    f"{core_overall['programming']:.0%} and machine learning in {core_overall['machine learning']:.0%}. "
-    "What differs is the business layer. Business analytics is required in only "
-    f"{core_overall['business analytics']:.0%} of programmes, and whether it appears depends heavily on "
-    "which school runs the degree: it is required in "
-    f"{core_by_college.loc['Business School','business_analytics_core']:.0%} of business-school programmes "
-    f"but {core_by_college.loc['Engineering/CS','business_analytics_core']:.0%} of those hosted by "
-    "engineering or computing departments. Two programmes with the same name can therefore offer quite "
-    "different training."
+    f"Quantitative training is close to universal: statistics is required in {core_overall['statistics']:.0%} "
+    f"of programmes that could be coded, programming in {core_overall['programming']:.0%} and machine "
+    f"learning in {core_overall['machine learning']:.0%}. The business layer is not. Business analytics is "
+    f"required in {core_overall['business analytics']:.0%}, and whether it appears depends on who hosts the "
+    f"degree: {core_by_college.loc['Business School','business_analytics_core']:.0%} of business-school "
+    f"programmes require it against {core_by_college.loc['Engineering/CS','business_analytics_core']:.0%} "
+    "of those run by engineering or computing departments. Two degrees with the same name can teach "
+    "different things."
 )
 P(
-    f"Second, most programmes do not tell applicants whether they need a GRE or GMAT: {missing['GRE_GMAT_policy']} "
-    f"of {N} records are silent. Of the {stated} that do state a policy, only "
-    f"{int(policy_counts.get('Required', 0))} require a test. Silence is not permission, and this is the "
-    "weakest evidence in the dataset."
+    f"Most programmes also do not say whether an admissions test is needed: {missing['GRE_GMAT_policy']} of "
+    f"{N} records are silent, and of the {stated} that state a policy only {int(policy_counts.get('Required', 0))} "
+    "require one. Silence is not permission, and this is the weakest evidence in the study. Graduate "
+    f"outcomes are published unevenly: {int(outcome_counts.get('Published', 0))} programmes publish "
+    f"employment results, {int(outcome_counts.get('Not published', 0))} explicitly do not, and "
+    f"{int(outcome_counts.get('Unknown', 0))} are unknown, with publication concentrated in North America."
 )
 P(
-    "Third, graduate outcomes are published unevenly. North American programmes publish employment "
-    f"results far more often than programmes elsewhere, while for {int(outcome_counts.get('Unknown', 0))} "
-    "records we could not establish either way. That is a reporting gap, not proof that outcomes are worse."
+    f"The recommendation is a portfolio of {len(optimal)} applications rather than a ranking. Each clears "
+    "five explicit gates (a non-business applicant is eligible, no work experience is required, a test is "
+    "optional or waivable, an application window falls in October-December 2026, and the claim rests on a "
+    "live official page), and the same ten survive five different weightings. Success is measurable: submit "
+    "8 of the 10 at least 14 days before each deadline, obtain 3 interview invitations by 31 March 2027, "
+    "and convert at least one."
 )
 P(
-    f"Fourth, most programmes take 12 months; the Oceania median is 24 months, but on only "
-    f"{int(duration_by_region.loc['Oceania','count'])} records."
-)
-P(
-    f"The practical recommendation is a portfolio of {len(optimal)} applications rather than a ranking. "
-    "Every programme in it clears five explicit gates (a non-business applicant is eligible, no work "
-    "experience is required, a test is optional or waivable, an application window falls in "
-    "October–December 2026, and the claim is supported by a live official page). The same portfolio "
-    "emerges under five different weightings of prerequisites, test policy, tuition and outcome "
-    "reporting, so it is not an artefact of one set of preferences. Success is measurable: submit at "
-    "least 8 of the 10 at least 14 days before each deadline, obtain at least 3 interview invitations "
-    "by 31 March 2027, and convert at least one."
-)
-P(
-    "Two cautions belong on the first page. The admissions fields were hand-coded twice and agreement "
-    f"was moderate (Cohen's κ = {kappa_row('test_policy','included').cohen_kappa_unweighted:.2f} for test "
-    f"policy and {kappa_row('prerequisite_status','included').cohen_kappa_unweighted:.2f} for "
-    "prerequisites), so admissions attributes are indicative rather than exact. And the data are "
-    "cross-sectional and purposively sampled: they can describe differences, but they cannot show that "
-    "a region or a school type causes them. Section 6 says exactly what would be needed to make that "
-    "claim."
+    "Two cautions belong on the first page. The admissions fields were hand-coded twice and agreement was "
+    f"only fair (Cohen's kappa {kappa_row('test_policy','included').cohen_kappa_unweighted:.2f} for test "
+    f"policy, {kappa_row('prerequisite_status','included').cohen_kappa_unweighted:.2f} for prerequisites), "
+    "so treat them as indicative. And the data are cross-sectional and purposively sampled: they can "
+    "describe differences but cannot show that a region or school type causes them. Section 5 states what "
+    "would be needed."
 )
 PAGEBREAK()
 
