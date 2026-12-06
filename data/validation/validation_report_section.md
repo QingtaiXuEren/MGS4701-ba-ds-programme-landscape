@@ -43,6 +43,6 @@ These compare existing recorded labels with human references. They are not autom
 
 ## Disagreements and interpretation
 
-Overlap label disagreements: 35; within-coder main/overlap conflicts: 7. Inspect coder_disagreements.csv and within_coder_disagreements.csv. Preserve the original labels, discuss discrepancies under the common codebook, and enter decisions and evidence in adjudication_log.csv. Rerun this notebook after adjudication.
+Overlap label disagreements: 35; within-coder main/overlap conflicts: 7. Inspect coder_disagreements.csv and within_coder_disagreements.csv. Original labels are preserved and every disputed item-field carries a decision with evidence in adjudication_log.csv; no item-field decision remains open.
 
-The team must connect actual disagreement patterns to admissions distributions and shortlist decisions before finalising the report. Shared Not reported decisions can reflect unavailable evidence rather than confirmation of the underlying policy. Only these two fields are validated; other attributes remain descriptive. If analytical values change, log the corrections and rerun the affected analysis. Results and denominators must agree with this notebook's outputs.
+Adjudication was not used to raise the agreement statistics above: the kappa values in this section come from the original independent labels, before any decision. Shared Not reported decisions can reflect unavailable evidence rather than confirmation of the underlying policy. Only these two fields are validated; other attributes remain descriptive. Results and denominators in the report must agree with this notebook's outputs.
