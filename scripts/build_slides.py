@@ -6,6 +6,7 @@ illustrations were generated for this deck and are passed in by path.
 """
 
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -236,6 +237,8 @@ def chrome(s, tag, title, number, total=21):
 
 
 def picture_fit(s, path, left, top, max_w, max_h, border=False):
+    if not Path(path).is_file():
+        return None
     with Image.open(path) as image:
         ratio = image.size[0] / image.size[1]
     width, height = max_w, max_w / ratio
@@ -252,6 +255,8 @@ def picture_fit(s, path, left, top, max_w, max_h, border=False):
 
 def cover_picture(s, path, left, top, width, height):
     """Place an image to fill the box, cropping the overflow."""
+    if not Path(path).is_file():
+        return None
     with Image.open(path) as image:
         img_ratio = image.size[0] / image.size[1]
     box_ratio = width / height
@@ -408,7 +413,7 @@ textbox(s, 7.12, 2.70, 5.3, 2.35,
 textbox(s, 0.62, 5.55, 12.1, 0.40, "Who this is for, and what changes if we are right",
         size=18, bold=True, color=NAVY)
 bullets(s, 0.62, 5.98, 12.1, 0.95, [
-    ("The student: ", "a ranked shortlist with a deadline order, instead of eleven open browser tabs."),
+    ("The student: ", "a short set with a submission order, instead of eleven open browser tabs."),
     ("The advisor: ", "a defensible reason to say 'apply here, not there' that is not a ranking."),
 ], size=17)
 notes(s, "[1:40-2:40] Qingtai. Keep the two questions visually separate: description versus decision. "
@@ -761,17 +766,29 @@ notes(s, "[17:20-18:40] Xiaoxue. Do not read all ten rows. Give the shape: nine 
 # ============================================================ 18. robustness
 s = slide()
 chrome(s, "Recommendation", "The choice survives a different set of preferences", 18, total)
-picture_fit(s, FIG / "09_portfolio_robustness.png", 0.62, 1.98, 7.55, 3.55, border=True)
-big_number(s, 8.45, 2.02, 4.25, f"{len(portfolio['robust_core'])}/10", "chosen in all five weightings",
+textbox(s, 0.62, 1.96, 7.55, 0.34, "Selected under all five weightings", size=17, bold=True, color=NAVY)
+always = [SHORT.get(p, p) for p in portfolio["robust_core"]]
+rect(s, 0.62, 2.36, 7.55, 2.28, fill=WHITE, line=LINE)
+rect(s, 0.62, 2.36, 0.07, 2.28, fill=TEAL)
+bullets(s, 0.95, 2.50, 3.45, 2.05, always[:5], size=16, bullet_color=TEAL, gap=3, spacing=1.0)
+bullets(s, 4.55, 2.50, 3.45, 2.05, always[5:], size=16, bullet_color=TEAL, gap=3, spacing=1.0)
+textbox(s, 0.62, 4.78, 3.60, 0.32, "Sometimes selected", size=17, bold=True, color=AMBER)
+textbox(s, 0.62, 5.12, 3.60, 0.82,
+        "Univ. of California, San Diego and MIT in four of five; Cornell and NYU in one.",
+        size=16, color=INK, spacing=1.05)
+textbox(s, 4.41, 4.78, 3.76, 0.32, "Never selected", size=17, bold=True, color=RED)
+textbox(s, 4.41, 5.12, 3.76, 0.82,
+        "Hong Kong, Johns Hopkins and Toronto, under every weighting tested.",
+        size=16, color=INK, spacing=1.05)
+textbox(s, 0.62, 6.06, 7.55, 0.70,
+        "Five weightings: baseline, tuition-first, prerequisite-first, test-first, outcomes-first.",
+        size=16, italic=True, color=MUTED, spacing=1.05)
+big_number(s, 8.45, 1.98, 4.25, f"{len(portfolio['robust_core'])}/10", "chosen in all five weightings",
            TEAL, number_size=48)
-big_number(s, 8.45, 3.55, 4.25, "2", "added in four of five", AMBER, number_size=46)
-callout(s, 8.45, 5.08, 4.25, 1.62, "Never selected",
-        "Hong Kong, Johns Hopkins, Toronto — under every weighting tested.",
+big_number(s, 8.45, 3.50, 4.25, "2", "added in four of five", AMBER, number_size=46)
+callout(s, 8.45, 5.02, 4.25, 1.66, "Why this matters",
+        "The advice does not depend on the weights we happened to choose.",
         accent=NAVY, size=17)
-textbox(s, 0.62, 5.72, 7.55, 1.10,
-        "Baseline, tuition-first, prerequisite-first, test-first and outcomes-first. The committed "
-        "portfolio is the robust core, so the advice does not depend on the weights we happened to "
-        "choose.", size=17, color=INK, spacing=1.15)
 notes(s, "[18:40-19:40] Xiaoxue. Frame robustness as the answer to the obvious objection: 'your "
          "weights are arbitrary'. Two programmes (UCSD, MIT) hover at four of five — mention them as "
          "the next-best alternatives.")
@@ -860,6 +877,27 @@ textbox(s, 0.85, 6.42, 11.6, 0.40,
         color=RGBColor(0xB9, 0xC9, 0xD8))
 notes(s, "[21:40-22:00] All. Stop talking. Leave the three-line summary on screen so the panel can "
          "read it while forming questions. If time is tight, skip the repository line.")
+
+
+
+# ---------------------------------------------------- speaker timing (20:00)
+SECONDS = [40, 60, 70, 70, 55, 50, 50, 80, 50, 70, 55, 55, 50, 80, 55, 55, 70, 55, 55, 55, 20]
+assert sum(SECONDS) == 1200, sum(SECONDS)
+
+
+def _stamp(total):
+    return f"{total // 60}:{total % 60:02d}"
+
+
+_elapsed = 0
+for _slide, _length in zip(prs.slides, SECONDS):
+    if not (_slide.has_notes_slide and _slide.notes_slide.notes_text_frame.text.strip()):
+        continue
+    _text = _slide.notes_slide.notes_text_frame.text
+    _slot = f"[{_stamp(_elapsed)}-{_stamp(_elapsed + _length)}]"
+    _slide.notes_slide.notes_text_frame.text = re.sub(r"^\[\d+:\d\d-\d+:\d\d\]", _slot, _text)
+    _elapsed += _length
+print("total speaking time:", _stamp(_elapsed))
 
 prs.save(OUT)
 print("Saved", OUT)
