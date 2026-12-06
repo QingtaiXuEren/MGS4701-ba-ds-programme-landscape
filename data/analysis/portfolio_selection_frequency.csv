@@ -1,0 +1,18 @@
+programme_id,times_selected,scenarios,share,university,region,utility
+Purdue_MSBA,5,5,1.0,Purdue University,North America,0.90375
+NWU_MLDS,5,5,1.0,Northwestern University,North America,0.7375
+UW_MSBA,5,5,1.0,University of Washington,North America,0.7462500000000001
+UMich_MBAn,5,5,1.0,University of Michigan,North America,0.5887500000000001
+UMN_MSBA,5,5,1.0,University of Minnesota,North America,0.6331249999999999
+UT_Austin_MSBA,5,5,1.0,The University of Texas at Austin,North America,0.605
+UWMadison_MSDS,5,5,1.0,University of Wisconsin-Madison,North America,0.7224999999999999
+NTU_MSBA,5,5,1.0,Nanyang Technological University,Asia,0.23357142857142857
+CMU_MSA,5,5,1.0,Carnegie Mellon University,North America,0.55125
+USC_MSBA,5,5,1.0,University of Southern California,North America,0.5631250000000001
+UCSD_MSBA,4,5,0.8,"University of California, San Diego",North America,0.520625
+MIT_MSBA,4,5,0.8,Massachusetts Institute of Technology,North America,0.51875
+Cornell_MPSBA,1,5,0.2,Cornell University,North America,0.47500000000000003
+NYU_MSDS,1,5,0.2,New York University,North America,0.47375
+HKU_MSBA,0,5,0.0,The University of Hong Kong,Asia,0.18
+JHU_MSBAAI,0,5,0.0,Johns Hopkins University,North America,0.366875
+UofT_MMA,0,5,0.0,University of Toronto,North America,0.38

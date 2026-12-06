@@ -1,0 +1,37 @@
+{
+  "candidates": 17,
+  "portfolio_size": 10,
+  "robust_core": [
+    "Purdue_MSBA",
+    "NWU_MLDS",
+    "UW_MSBA",
+    "UMich_MBAn",
+    "UMN_MSBA",
+    "UT_Austin_MSBA",
+    "UWMadison_MSDS",
+    "NTU_MSBA",
+    "CMU_MSA",
+    "USC_MSBA"
+  ],
+  "marginal_added": [],
+  "never_selected": [
+    "HKU_MSBA",
+    "JHU_MSBAAI",
+    "UofT_MMA"
+  ],
+  "scenarios": [
+    "baseline",
+    "tuition_first",
+    "prereq_first",
+    "test_first",
+    "outcomes_first"
+  ],
+  "weights_baseline": {
+    "prereq": 0.3,
+    "test": 0.2,
+    "tuition": 0.3,
+    "outcomes": 0.2
+  },
+  "success_measure": "Submit at least 8 of the 10 recommended applications at least 14 days before each programme's earliest stated deadline; obtain at least 3 interview invitations by 31 March 2027; obtain at least 1 offer from a programme meeting all five fit gates.",
+  "limitation": "Utility weights are a stated preference, not estimated from outcomes; tuition is compared only within currency and fee bases differ; application-fee data are too sparse for a budget constraint."
+}

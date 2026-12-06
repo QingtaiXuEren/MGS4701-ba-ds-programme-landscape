@@ -1,25 +1,34 @@
 # BA/DS Master's Programme Landscape 2026
 
-**A reproducible pilot dataset and analysis of Business Analytics and Data Science master's programmes across four regions — 152 verified records, two-field human validation with Cohen's kappa, and an explicit fit model for shortlisting.**
-
 <p>
 <img alt="records" src="https://img.shields.io/badge/records-152%20(148%20programmes)-1f6feb">
 <img alt="regions" src="https://img.shields.io/badge/regions-4-1f6feb">
-<img alt="validation" src="https://img.shields.io/badge/validation-40%20double--coded-2ea043">
-<img alt="python" src="https://img.shields.io/badge/python-3.11%2B-3776ab">
+<img alt="validation" src="https://img.shields.io/badge/validation-kappa%200.30-2ea043">
+<img alt="release" src="https://img.shields.io/badge/release-final-orange">
+<img alt="python" src="https://img.shields.io/badge/python-3.12%2B-3776ab">
 <img alt="license" src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-lightgrey">
 </p>
 
+## What this project is
+
+**In one paragraph.** We collected 152 master's programme records in Business Analytics and Data Science
+from the official pages of universities in North America, Europe, Asia and Oceania between 26 September
+and 31 October 2026, cleaned them to 152 analysis records covering 148 distinct programmes, and asked two
+questions of them: how the programmes differ in curriculum, prerequisites, test policy, tuition, duration
+and public outcome reporting; and which 8–12 of them form a defensible application portfolio for a WKU
+Business Analytics graduate applying in October–December 2026. We hand-coded the two decision-critical
+admissions fields twice to measure how reliable they are, decomposed a regional curriculum gap into
+"different mix of school types" versus "different curriculum inside the same type of school", and solved
+the shortlist as a constrained selection problem that stays stable across five different weightings. The
+result is a descriptive picture where quantitative training is near-universal and the business layer is
+not, plus a ten-programme portfolio with a pre-registered success measure — and an explicit statement that
+the data cannot support causal claims about regions or school types.
+
+📄 **Report:** [`report/15_final_group_report.doc`](report/15_final_group_report.doc) (submit this) ·
+[`.docx`](report/15_final_group_report.docx) · [`.pdf`](report/15_final_group_report.pdf)
+🏷️ **Release:** tag [`final`](https://github.com/QingtaiXuEren/MGS4701-ba-ds-programme-landscape/releases/tag/final)
+
 ---
-
-## Why this repository exists
-
-Choosing a master's programme is usually done with anecdotes and rankings. This project replaces that with a small, auditable dataset: every row is a programme-year tied to an official university page, every derived figure comes from a notebook, and the two most decision-relevant fields were independently hand-coded so the measurement itself can be checked.
-
-Two questions drive it:
-
-- **RQ1** — How do BA and DS master's programmes in North America, Europe, Asia and Oceania differ in curriculum composition, prerequisites, test policy, tuition, duration and public reporting of outcomes, and how does that vary by region, school type and college type?
-- **RQ2** — Which 8–12 programmes form a defensible shortlist for a WKU BA graduate applying between October and December 2026, under explicit fit criteria?
 
 ## Headline results
 
@@ -67,24 +76,32 @@ Two honest caveats:
 
 Only these two fields are validated. Curriculum flags, tuition, duration, work experience and outcome reporting remain descriptive.
 
-## The shortlist
+## The recommended portfolio
 
-Ten programmes pass every observed gate: explicit non-business eligibility, no mandatory work experience, GRE/GMAT optional/not required/conditionally waived, at least one deadline on or after 1 October 2026, and a live official source URL. Missing values fail a gate rather than scoring in a programme's favour.
+17 distinct programmes clear all five gates (non-business applicants explicitly
+eligible; no mandatory work experience; GRE/GMAT optional, not required, or conditionally waivable; at
+least one deadline on or after 1 October 2026; a live official source). A missing value fails its gate
+rather than counting in a programme's favour. Ten of them are selected by maximising a stated utility
+over prerequisites, test policy, tuition and outcome reporting; the same ten survive all five
+weightings tested, so the choice is not an artefact of one weighting.
 
-| # | Programme | Deadline(s) | Tuition |
-|---|---|---|---:|
-| 1 | Purdue University — MS Business Analytics & Information Management | 2026-12-15; 2027-04-01 | 56,700 USD |
-| 2 | Northwestern University — MS Machine Learning & Data Science | 2026-12-01; 2027-01-15 | 94,648 USD |
-| 3 | University of Washington — MS Business Analytics | 2026-10-20; 2027-01-05 | 62,955 USD |
-| 4 | MIT — Master of Business Analytics | 2027-01-05 | 96,884 USD |
-| 5 | UC San Diego — MS Business Analytics | 2026-10-01 → 2027-05-15 | 78,550 USD |
-| 6 | University of Minnesota — MS Business Analytics & AI | 2026-11-01 → 2027-05-15 | 56,250 USD |
-| 7 | University of Michigan — Master of Business Analytics | 2026-09-11 → 2027-05-14 | 72,063 USD |
-| 8 | UT Austin — MS Business Analytics & AI | 2026-10-20 → 2027-05-11 | 59,700 USD |
-| 9 | UW–Madison — MS Data Science | 2027-02-15 | 48,000 USD |
-| 10 | Carnegie Mellon — Full-Time MS Business Analytics | 2026-10-14 → 2027-03-03 | 80,244 USD |
+| # | Programme | Region | Earliest deadline | Tuition | Utility |
+|---|---|---|---|---:|---:|
+| 1 | Purdue University - Master of Science in Business Analytics and Information Management | North America | 2026-12-15 | 56,700 USD | 0.90 |
+| 2 | University of Washington - Master of Science in Business Analytics | North America | 2026-10-20 | 62,955 USD | 0.75 |
+| 3 | Northwestern University - Master of Science in Machine Learning and Data Science (MLDS) | North America | Priority: 2026-12-01 | 94,648 USD | 0.74 |
+| 4 | University of Wisconsin-Madison - Master of Science in Data Science | North America | 2027/2/15 | 48,000 USD | 0.72 |
+| 5 | University of Minnesota - Master of Science in Business Analytics & Artificial Intelligence (MSBAi) | North America | 2026-11-01 | 56,250 USD | 0.63 |
+| 6 | The University of Texas at Austin - Master of Science in Business Analytics and Artificial Intelligence | North America | 2026-10-20 | 59,700 USD | 0.60 |
+| 7 | University of Michigan - Master of Business Analytics | North America | 2026-09-11 | 72,063 USD | 0.59 |
+| 8 | University of Southern California - Master of Science in Business Analytics (MSBA) | North America | 2026-11-01 | 83,853 USD | 0.56 |
+| 9 | Carnegie Mellon University - Full-Time Master of Science in Business Analytics (MSBA) | North America | 2026-10-14 | 80,244 USD | 0.55 |
+| 10 | Nanyang Technological University - MSc Business Analytics | Asia | 2027/3/31 | 75,210 SGD | 0.23 |
 
-> **Provisional, not advice.** All ten are North American: that reflects the recorded evidence and reporting completeness of this pilot, not a judgement that other regions lack suitable programmes. Deadlines, degree equivalency, English requirements and fee bases must each be re-checked on the official page before applying.
+> **Provisional, not admissions advice.** 9 of the ten are North American and 1 is Asian. That tilt
+> follows from where evidence is published, not from teaching quality. Deadlines, degree equivalency,
+> English requirements and fee bases must each be re-checked on the official page before applying.
+> Figure 10 in the report shows which choices survive a different weighting.
 
 ## Repository layout
 
@@ -96,37 +113,74 @@ Ten programmes pass every observed gate: explicit non-business eligibility, no m
 │   ├── reference/frozen_152/               # frozen outputs the cleaning notebook asserts against
 │   ├── validation/                         # blind packets, completed coder files,
 │   │                                       # agreement, disagreements, adjudication log, gold set
-│   └── analysis/                           # descriptive tables, eligibility pool, shortlist
+│   └── analysis/                           # descriptive tables, eligibility pool, portfolio
 ├── notebooks/
-│   ├── 12_cleaning_152.ipynb               # 155 → 152, parsing, harmonisation, dedup log
+│   ├── 12_cleaning_152.ipynb               # 155 -> 152, parsing, harmonisation, dedup log
 │   ├── 13_validation_executed.ipynb        # coverage, kappa, recorded-label agreement, disagreements
-│   └── 14_analysis.ipynb                   # descriptive statistics, 7 figures, RQ2 shortlist
-├── figures/                                # exported PNGs (regenerate with 14_analysis)
+│   ├── 14_analysis.ipynb                   # descriptive statistics, figures 1-8, eligibility pool
+│   ├── 15_diagnostic_decomposition.ipynb   # regional gap: composition vs within-school-type
+│   ├── 16_prescriptive_portfolio.ipynb     # constrained portfolio, 5 weightings, robustness
+│   └── collection/                         # the original regional collection notebooks
+├── figures/                                # 10 exported PNGs (regenerate with 14-16)
 ├── report/
-│   ├── 15_final_group_report.pdf           # final submitted report
-│   └── 15_final_group_report.docx
+│   ├── 15_final_group_report.doc           # final report (submission format)
+│   ├── 15_final_group_report.docx
+│   └── 15_final_group_report.pdf
+├── scripts/
+│   ├── check_integrity.py                  # 21 assertions on counts, kappa, outputs
+│   ├── build_final_report.py               # rebuilds the report from the data files
+│   ├── make_data_dictionary.py             # rebuilds docs/data_dictionary.md
+│   └── execute_notebook.py                 # runs a notebook and stores its outputs
 └── docs/
     ├── data_dictionary.md                  # every field, its type and its missing count
+    ├── ai_use_log.md                       # AI use log (also Appendix B of the report)
+    ├── contributions.md                    # individual contribution statement (Appendix C)
     ├── gold_set_codebook.csv               # label definitions used by both coders
     ├── coding_instructions.md              # the brief given to each coder
     ├── validation_summary.md               # report-ready validation section
     ├── validation_results_and_gold_set.xlsx
     ├── member_C_source_check_30.xlsx       # 30-link official-source audit
-    └── deliverables.md                     # marking-criteria → file map
+    └── deliverables.md                     # brief -> file map
 ```
 
-## Reproduce it
+## Run the analysis
 
 ```bash
-python -m venv .venv && .venv\Scripts\activate     # Windows
+python -m venv .venv
+.venv\Scripts\activate            # Windows;  source .venv/bin/activate on macOS/Linux
 pip install -r requirements.txt
 
-jupyter lab        # then run the notebooks in order: 12 → 13 → 14
+# run in order; each notebook finds the repository root itself
+jupyter lab        # 12 -> 13 -> 14 -> 15 -> 16
+
+# or from a terminal, writing outputs back into the notebooks
+python scripts/execute_notebook.py notebooks/12_cleaning_152.ipynb
+python scripts/execute_notebook.py notebooks/13_validation_executed.ipynb
+python scripts/execute_notebook.py notebooks/14_analysis.ipynb
+python scripts/execute_notebook.py notebooks/15_diagnostic_decomposition.ipynb
+python scripts/execute_notebook.py notebooks/16_prescriptive_portfolio.ipynb
+
+# verify the artefacts, then rebuild the report
+python scripts/check_integrity.py
+python scripts/build_final_report.py
 ```
 
-The notebooks locate the project root themselves (or honour `BA_DS_PROJECT_ROOT`), so they run from the repository root or from `notebooks/`. `12_cleaning_152.ipynb` re-derives the 152 records from the raw file and asserts row-by-row equality against `data/reference/frozen_152/`; `13_validation_executed.ipynb` recomputes every agreement figure from the completed coder files; `14_analysis.ipynb` regenerates all seven figures and the shortlist CSV.
+| Step | Notebook | What it produces |
+|---|---|---|
+| 1 | `12_cleaning_152.ipynb` | 155 → 152 records; asserts row-by-row equality with `data/reference/frozen_152/` |
+| 2 | `13_validation_executed.ipynb` | κ, coverage and disagreement tables from the completed coder files |
+| 3 | `14_analysis.ipynb` | Figures 1–8, `data/analysis/rq2_eligibility_pool.csv` |
+| 4 | `15_diagnostic_decomposition.ipynb` | Composition/within decomposition, Figure 9 |
+| 5 | `16_prescriptive_portfolio.ipynb` | Optimal portfolio, robustness, Figure 10 |
+| 6 | `scripts/build_final_report.py` | Rebuilds the DOCX report from those outputs |
 
-Verified on Python 3.12.10 with pandas 3.1.0, numpy 2.5.4 and matplotlib 3.11.2.
+The report's numbers are read from these files at build time, so a stale figure cannot survive a rebuild.
+
+## Reference
+
+The report cites Cohen (1960) for the kappa coefficient, Kitagawa (1955) for the decomposition, and
+Landis & Koch (1977) for the agreement benchmarks. Programme evidence is the official page recorded in
+`source_url` on every row; no secondary ranking data enter the analysis.
 
 ## Reading the data honestly
 
@@ -135,11 +189,19 @@ Verified on Python 3.12.10 with pandas 3.1.0, numpy 2.5.4 and matplotlib 3.11.2.
 - **The frame is purposive, not representative.** QS Top 100-oriented sampling with uneven regional depth; no claim about all BA/DS programmes is warranted.
 - **`year` mixes 2026 (130) and 2027 (22) labels**, read as intake years. Confirm before any year-on-year comparison.
 - **Free-text fields remain un-harmonised** (`english_requirement`, `minimum_gpa`, `application_fee`, deadlines). Treat them as recorded evidence, not categories.
-- **`duplicate_programme_id` is an audit flag from the 155-row file**, not a property of the 152-row table: 11 rows still carry it while only 8 belong to genuinely repeated programmes. The shortlist uses it to avoid listing one programme twice, which also removes three programmes that became unique after de-duplication. Removing that rule would admit NUS MSc Business Analytics to the eligibility pool; the published shortlist keeps the submitted rule.
+- **`duplicate_programme_id` is an audit flag from the 155-row file**, not a property of the 152-row table: 11 rows still carry it while only 8 belong to genuinely repeated programmes. The portfolio rule uses it to avoid listing one programme twice.
+- **No causal claim is made.** The decomposition in notebook 15 separates composition from within-school-type differences; it does not identify an effect. Section 5 of the report states the four designs that would be needed.
 
 ## AI use
 
-An AI assistant supported official-site review, evidence extraction, coding drafts, validation execution, disagreement tabulation, shortlist reconciliation and report production. Member C reviewed staged outputs and acted as final integrator. Human coders produced the two independent coding files that the kappa figures come from; no inter-coder statistic was invented. See the AI-use log in the report for the same disclosure.
+AI assistance (GitHub Copilot, OpenAI Codex) supported official-site review, evidence extraction, coding
+drafts, validation execution, disagreement tabulation, the decomposition and portfolio notebooks, and
+report production. **Both coder files contain AI-assisted work**, so the reported kappa measures agreement
+between two coder submissions rather than between two unaided humans; the report says so explicitly and
+does not claim automated-extraction accuracy. No kappa value or disagreement count was invented, agreement
+is reported before adjudication, and all decisions are logged. Full detail:
+[`docs/ai_use_log.md`](docs/ai_use_log.md). Individual contributions:
+[`docs/contributions.md`](docs/contributions.md).
 
 ## License
 

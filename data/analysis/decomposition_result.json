@@ -1,0 +1,48 @@
+{
+  "outcome": "business_analytics_core",
+  "n_records": 152,
+  "comparisons": [
+    {
+      "comparison": "North America vs Asia",
+      "group_a": "North America",
+      "group_b": "Asia",
+      "total": 0.1659,
+      "composition": 0.1281,
+      "within": 0.0378,
+      "residual": 0.0,
+      "n_a": 37,
+      "n_b": 29,
+      "dropped_strata": ""
+    },
+    {
+      "comparison": "North America vs Europe",
+      "group_a": "North America",
+      "group_b": "Europe",
+      "total": 0.175,
+      "composition": 0.1398,
+      "within": 0.0351,
+      "residual": 0.0,
+      "n_a": 37,
+      "n_b": 38,
+      "dropped_strata": ""
+    },
+    {
+      "comparison": "Europe vs Asia",
+      "group_a": "Europe",
+      "group_b": "Asia",
+      "total": -0.0091,
+      "composition": 0.0278,
+      "within": -0.0368,
+      "residual": -0.0,
+      "n_a": 38,
+      "n_b": 29,
+      "dropped_strata": ""
+    }
+  ],
+  "figures": [
+    "figures/08_decomposition.png",
+    "figures/10_missingness_by_region.png"
+  ],
+  "causal_claim": false,
+  "identification_note": "Cross-sectional purposive sample; no treatment variation, pre-period or assignment mechanism."
+}
